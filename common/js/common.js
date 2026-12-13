@@ -5,7 +5,9 @@ const fn_init = function () {
 	document.body.style.width = 'calc(100vw - 22px)';
 	document.body.style.height = 'calc(100vh - 22px)';
 	// document.body.style.backgroundColor = '#202124';
+
 	document.getElementById('title').innerText = document.title;
+	document.getElementById('refreshBtn').addEventListener('click', fn_refresh);
 };
 
 const fn_newLine = function (...args) {
